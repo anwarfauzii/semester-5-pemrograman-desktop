@@ -1,0 +1,17 @@
+
+=============================================
+               STRUK RESTORAN UT-RESTO       
+=============================================
+Item                 Qty   Subtotal       
+---------------------------------------------
+Soto                 5     Rp85.000 (Disc 15% -> Rp72.250)
+Jus Alpukat          4     Rp80.000 (Disc 5% -> Rp76.000)
+Es Teh Manis         1     Rp5.000
+---------------------------------------------
+Total Harga Menu (Normal)     : Rp170.000
+Total Potongan Diskon         : -Rp16.750
+Pajak Restoran (10%)          : Rp15.325
+Biaya Pelayanan               : Rp20.000
+---------------------------------------------
+TOTAL AKHIR YANG HARUS DIBAYAR: Rp188.575
+=============================================

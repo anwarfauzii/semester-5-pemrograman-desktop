@@ -1,0 +1,9 @@
+MAKANAN;Nasi Goreng;15000;Berat
+MINUMAN;Es Teh Manis;5000;Dingin
+MAKANAN;Mie Goreng;13000;Berat
+MAKANAN;Siomay;10000;Camilan
+MAKANAN;Soto;17000;Kuah
+DISKON;Promo Ramadhan;Soto;15
+MAKANAN;Batagor;14000;Camilan
+MINUMAN;Jus Alpukat;20000;Dingin
+DISKON;Promo Idul Adha;Jus Alpukat;5
